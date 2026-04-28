@@ -1,17 +1,17 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:  Franklin Wilmer Jamioy Tisoy
+Fecha: 27 de abril del 2026
+Nombre de la rama: Franklin_Wilmer_Jamioy_Tisoy
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: si, explica correctamente que es lo que se quiere conseguir del formulario. 
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: si, se detalla que se quiere hacer con la informacion.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: si, cada campo tiene una etiqueta que ayuda a entender el formulario.
 
 4. ¿El lenguaje usado es sencillo y comprensible?
 Respuesta:
@@ -23,10 +23,11 @@ Respuesta:
 Respuesta:
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: Si, el formulario tiene un Checklist donde se acepta que la información 
+sea usada unicamente para la comunidad.
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta:si, es visible y resalta. 
 
 9. ¿La página se puede leer con facilidad?
 Respuesta:

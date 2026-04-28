@@ -19,6 +19,8 @@ body {
   h1 {
     font-size: 28px;
     margin-bottom: 12px;
+    color: #150477;
+    text-align: center;
   }
   
   p {
@@ -38,7 +40,11 @@ body {
     margin-bottom: 6px;
   }
   
-  input,
+  input{
+    padding: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+  }
   textarea {
     width: 100%;
     padding: 8px;
@@ -54,5 +60,8 @@ body {
     padding: 10px 16px;
     font-size: 16px;
     cursor: pointer;
+    margin-left: 245px;
+    color: #0a0816;
+    background-color: #1076d6;
   }
   
